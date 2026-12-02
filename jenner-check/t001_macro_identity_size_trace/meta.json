@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_identity_size_trace",
+  "source_file": "SAS4GL/macros/utils.sas",
+  "source_blob_sha": "bc984a319793d09593f956aabddfb0903e9b831d",
+  "source_commit": "55abdc7e873cb387c4457cf820a7e1c3c7d74faf",
+  "notes": "utils.sas macros copied unchanged (plot_matrix definition omitted); caller builds a 4x4 identity with create_identity_matrix and reads size, numeric_var_count, trace."
+}

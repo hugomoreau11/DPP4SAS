@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_compute_K",
+  "source_file": "SAS4GL/macros/utils.sas",
+  "source_blob_sha": "bc984a319793d09593f956aabddfb0903e9b831d",
+  "source_commit": "55abdc7e873cb387c4457cf820a7e1c3c7d74faf",
+  "notes": "utils.sas macros copied unchanged (plot_matrix definition omitted); caller feeds a 3x3 L kernel to compute_K (PROC IML, K = I - inv(L+I))."
+}

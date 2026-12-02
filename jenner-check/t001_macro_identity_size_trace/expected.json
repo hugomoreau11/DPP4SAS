@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-02T18:40:47.974903Z",
+  "_captured_run_id": "r_2fb32c931f3446c09b3cd0fafcbf898f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.UNIT4 has 4 observations and 4 variables.",
+    "NOTE: size=4 vars=4 trace=4"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
